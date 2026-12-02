@@ -1,0 +1,38 @@
+:root {
+  --bg-page: #f4f6f9;
+  --bg-card: #ffffff;
+  --bg-subtle: #f8fafc;
+  --border: #e2e8f0;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --buy: #059669;
+  --buy-bg: #ecfdf5;
+  --buy-border: #a7f3d0;
+  --sell: #dc2626;
+  --sell-bg: #fef2f2;
+  --sell-border: #fecaca;
+  --accent: #2563eb;
+  --accent-bg: #eff6ff;
+  --warning: #d97706;
+  --warning-bg: #fffbeb;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+code,
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
